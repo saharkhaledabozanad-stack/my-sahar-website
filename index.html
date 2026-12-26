@@ -3,39 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <title>مطعمنا</title>
+<style>
+body{font-family:Arial;background:#fff8f0;margin:0;text-align:center}
+header{background:#d35400;color:white;padding:25px}
+nav{background:#333;padding:10px}
+nav a{color:white;margin:10px;text-decoration:none;font-weight:bold}
+section{padding:25px}
+.card{background:white;display:inline-block;width:200px;margin:10px;padding:15px;border-radius:10px;box-shadow:0 2px 5px #ccc}
+button{background:#d35400;color:white;border:0;padding:10px 20px;border-radius:5px}
+footer{background:#333;color:white;padding:15px}
+</style>
 </head>
 <body>
 
-<h1>أهلاً فيكم بمطعمنا</h1>
-<p>أشهى الأكلات بأحلى الأسعار</p>
-<img src="restaurant.jpg" alt="المطعم" width="300">
+<header>
+<h1>🍔 مطعمنا</h1>
+<p>أطيب أكل، بأحلى سعر</p>
+</header>
 
-<br><br>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#menu">المنيو</a>
+<a href="#about">من نحن</a>
+<a href="#contact">تواصل معنا</a>
+</nav>
 
-<a href="menu.html">المنيو</a>
-<a href="drinks.html">المشروبات والحلويات</a>
-<a href="order.html">اطلب هلا</a>
+<section id="home">
+<h2>أهلاً وسهلاً فيكم بمطعمنا</h2>
+<p>نقدم لكم أشهى الوجبات كل يوم، أكل نظيف وزاكي وسريع</p>
+<button>اطلب الآن</button>
+</section>
 
-<h2>أشهر أكلاتنا</h2>
+<section id="menu">
+<h2>🍽️ المنيو</h2>
+<div class="card"><h3>🍔 برجر</h3><p>برجر لحم مع بطاطا وكولا</p><p><b>15 شيكل</b></p><button>اطلب</button></div>
+<div class="card"><h3>🍕 بيتزا</h3><p>بيتزا جبنة وخضار</p><p><b>25 شيكل</b></p><button>اطلب</button></div>
+<div class="card"><h3>🌯 شاورما</h3><p>شاورما دجاج مع ثومية</p><p><b>12 شيكل</b></p><button>اطلب</button></div>
+<div class="card"><h3>🍗 دجاج مقلي</h3><p>قطعتين دجاج مع بطاطا</p><p><b>20 شيكل</b></p><button>اطلب</button></div>
+<div class="card"><h3>🍟 بطاطا</h3><p>بطاطا مقلية مقرمشة</p><p><b>8 شيكل</b></p><button>اطلب</button></div>
+<div class="card"><h3>🥤 كولا</h3><p>مشروب غازي بارد</p><p><b>3 شيكل</b></p><button>اطلب</button></div>
+</section>
 
-<h3>برجر لحم</h3>
-<img src="burger.jpg" alt="برجر" width="200">
-<p>السعر: 25 شيكل</p>
-<button>اطلب هلا</button>
+<section id="about">
+<h2>من نحن</h2>
+<p>مطعمنا فتح سنة 2024، وهدفنا نقدم أكل زاكي ونظيف لكل الناس.</p>
+</section>
 
-<h3>بيتزا خضار</h3>
-<img src="pizza.jpg" alt="بيتزا" width="200">
-<p>السعر: 30 شيكل</p>
-<button>اطلب هلا</button>
-
-<h3>شاورما دجاج</h3>
-<img src="shawarma.jpg" alt="شاورما" width="200">
-<p>السعر: 15 شيكل</p>
-<button>اطلب هلا</button>
-
+<section id="contact">
 <h2>تواصل معنا</h2>
-<p>رقم الجوال: 0590000000</p>
-<p>العنوان: غزة</p>
+<p>📞 0599-000000</p>
+<p>📍 غزة، فلسطين</p>
+<p>🕐 كل يوم من 9 الصبح لـ 11 بالليل</p>
+</section>
+
+<footer>
+<p>© 2026 مطعمنا - كل الحقوق محفوظة</p>
+</footer>
 
 </body>
-</html>v
+</html>
